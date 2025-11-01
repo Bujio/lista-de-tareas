@@ -1,0 +1,19 @@
+{
+  "name": "lista-tareas",
+  "version": "1.0.0",
+  "description": "",
+"scripts": {
+    "start": "webpack serve",
+    "build": "webpack",
+    "dev": "webpack --watch"
+  },
+  "devDependencies": {
+    "webpack": "^5.x.x",
+    "webpack-cli": "^5.x.x",
+    "webpack-dev-server": "^4.x.x",
+    "html-webpack-plugin": "^5.x.x",
+    "style-loader": "^3.x.x",
+    "css-loader": "^6.x.x",
+    "html-loader": "^4.x.x"
+  }
+}
